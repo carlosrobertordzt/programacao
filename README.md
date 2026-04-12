@@ -1,2 +1,2 @@
 # programacao
-Python, HTML, CSS
+Python
